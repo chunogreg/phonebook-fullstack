@@ -1,6 +1,6 @@
 # Phonebook - Full-Stack App
 
-Full-stack contact management application with React frontend and Node.js backend from Full Stack Open (Parts 2 and 3).
+Full-stack contact management application with React frontend and Node.js backend.
 
 **Frontend:** React
 **Backend:** Node.js + Express
